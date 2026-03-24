@@ -1,0 +1,37 @@
+{
+  "expo": {
+    "name": "HostelApp",
+    "slug": "HostelApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "hostelapp",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": false,
+    "icon": "./assets/images/icon.png",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#ffffff",
+        "foregroundImage": "./assets/images/android-icon-foreground.png"
+      },
+      "edgeToEdgeEnabled": false,
+      "package": "com.anonymous.HostelApp"
+    },
+    "web": {
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ]
+  }
+}
