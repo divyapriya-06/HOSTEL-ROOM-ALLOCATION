@@ -1,50 +1,37 @@
-# Welcome to your Expo app 👋
+# Hostel Room Allocation - Mobile App 📱🏠
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This is the professional React Native (Expo) frontend for the **Hostel Room Allocation System**. It features a premium 3D design to provide a stunning user experience for Students, Wardens, and Admins.
 
-## Get started
+---
 
-1. Install dependencies
+## 🎨 Design Highlights
+- **3D Premium UI**: Custom gradients and deep shadows for a modern aesthetic.
+- **Dynamic Dashboards**: Distinct layouts for Student, Warden, and Admin portals.
+- **Real-Time Updates**: Integrated with Socket.io for instant request approvals and registration alerts.
+- **Bulk Upload Portal**: Admin-only feature for uploading CSV/JSON/PNG/PDF data.
 
+---
+
+## 🚀 Get Started
+
+1. **Install Dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
+2. **Configuration**
+   Ensure the `src/core/config.ts` matches your machine's IP address.
 
+3. **Start the App**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📂 Features Included
+- **Login/Registration**: With status validation (Approved/Pending/Vacated).
+- **Room Management**: Automatic/Manual room assignment.
+- **Request Workflows**: Vacate and Room Change request management.
+- **Secure Access**: JWT-based session management.
+- **Profile Modal**: Quick access to professional user details.
